@@ -1,6 +1,6 @@
-[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | **English**
-
 # Lunar Vegetarian Calendar
+
+[简体中文](./README.md) | [繁體中文](./README.zh-Hant.md) | **English**
 
 A subscribable calendar of the 1st and 15th days of each Chinese lunar month, updated automatically, with a reminder the evening before. Made for people who eat vegetarian or worship on those days.
 

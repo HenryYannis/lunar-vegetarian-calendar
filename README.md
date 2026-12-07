@@ -1,6 +1,6 @@
-**简体中文** | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md)
-
 # 农历初一十五订阅日历
+
+**简体中文** | [繁體中文](./README.zh-Hant.md) | [English](./README.en.md)
 
 农历初一、十五的订阅日历，自动更新，前一晚提醒，适合吃素、食斋、礼佛的人使用。
 
